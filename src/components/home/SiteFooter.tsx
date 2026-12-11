@@ -78,8 +78,8 @@ export function SiteFooter() {
             <Link href="/vilkar">Vilkår</Link>
             <CookieSettingsButton>Cookie-innstillinger</CookieSettingsButton>
           </nav>
-          <a href="https://www.nidus.no" target="_blank" rel="noopener">
-            Laget av Nidus ↗
+          <a href="https://www.ilyassolutions.no" target="_blank" rel="noopener">
+            Laget av Ilyas Solutions ↗
           </a>
         </div>
       </footer>
